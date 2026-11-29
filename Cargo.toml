@@ -1,0 +1,7 @@
+[package]
+name = "celestial-clicker"
+version = "1.0.0"
+edition = "2021"
+
+# Windows desktop APIs are linked directly; no crates are needed.
+
